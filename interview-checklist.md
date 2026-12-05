@@ -35,11 +35,15 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
-2.
+
+1. The architecture consists of a web ui made of html css js, the backend end runs on python with the server running on fastapi  
+it consists of a chat page , a handler() a agent loop and the tools arent defined yet.  
+
+2. We do not know if the answer is right, we may consider it to be correct if out rules also point out the same as the ai did.
+
 3.
-4.
-5.
-6.
-7.
+4. We send another request to the model api , three times if it dosent work then we send a polite reply that the model isnt available or is being throttled.
+5. The model only gets access to the data the user allows it to reach. the .env variables are forbiddent to be read by the model.
+6. a vector array and a hash set for module 2
+7. every message has a token and a time required printed after it. the cost for the tokens used can be seen in the langsmith dashboard
 8.
