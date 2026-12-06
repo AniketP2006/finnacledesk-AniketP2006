@@ -50,6 +50,8 @@ the agent cant send reply to any message unrelated to the board.
 The model cannot call tools with the user data, it is instead done by checking what user is logged in
 6. a vector array and a hash set for module 2
 we make a Langraph in 3b.
+we used a set in 4th module.
 7. every message has a token and a time required printed after it. the cost for the tokens used can be seen in the langsmith dashboard
 8. We built module1 module2 and module3a until now  
 module 3a implemented a tool for accesing user claims.
+module 4 we built an implementation of the claim approval process by the agent and implemented guardrails.
