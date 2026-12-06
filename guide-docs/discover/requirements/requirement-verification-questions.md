@@ -105,3 +105,4 @@ Based on the code, tests, and task description, I'm making these assumptions:
 7. **Expense dates are valid ISO format strings** (YYYY-MM-DD) that can be parsed by `datetime.date.fromisoformat()`.
 
 8. **The earlier_claims list contains only relevant fields** (vendor and expense_date) for this employee, already filtered by the caller.
+3.
