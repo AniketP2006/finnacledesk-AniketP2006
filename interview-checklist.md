@@ -38,12 +38,15 @@ For each question, write two or three sentences in your own words, with one real
 
 1. The architecture consists of a web ui made of html css js, the backend end runs on python with the server running on fastapi  
 it consists of a chat page , a handler() a agent loop and the tools arent defined yet.  
+  in 3a we added a mcp server and a tool which has access to the users claims without passing info about the user
 
 2. We do not know if the answer is right, we may consider it to be correct if out rules also point out the same as the ai did.
 
-3.
+3. The agent is not allowed to send information about the user in its tool calls, we enforce it using pydantic validation.
 4. We send another request to the model api , three times if it dosent work then we send a polite reply that the model isnt available or is being throttled.
-5. The model only gets access to the data the user allows it to reach. the .env variables are forbiddent to be read by the model.
+5. The model only gets access to the data the user allows it to reach. the .env variables are forbiddent to be read by the model
+The model cannot call tools with the user data, it is instead done by checking what user is logged in
 6. a vector array and a hash set for module 2
 7. every message has a token and a time required printed after it. the cost for the tokens used can be seen in the langsmith dashboard
-8.
+8. We built module1 module2 and module3a until now  
+module 3a implemented a tool for accesing user claims.
