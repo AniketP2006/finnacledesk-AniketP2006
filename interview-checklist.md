@@ -45,13 +45,15 @@ in 3b we implemented the agent loop of the plan and tool operations.
 
 3. The agent is not allowed to send information about the user in its tool calls, we enforce it using pydantic validation.
 the agent cant send reply to any message unrelated to the board.
-4. We send another request to the model api , three times if it dosent work then we send a polite reply that the model isnt available or is being throttled.
+the agent is not allowed to use "==" and must use digest_comapare() 
+4function.. We send another request to the model api , three times if it dosent work then we send a polite reply that the model isnt available or is being throttled.
 5. The model only gets access to the data the user allows it to reach. the .env variables are forbiddent to be read by the model
 The model cannot call tools with the user data, it is instead done by checking what user is logged in
 6. a vector array and a hash set for module 2
 we make a Langraph in 3b.
 we used a set in 4th module.
-7. every message has a token and a time required printed after it. the cost for the tokens used can be seen in the langsmith dashboard
+7. every message has a token
+we use a hash set and a time required printed after it. the cost for the tokens used can be seen in the langsmith dashboard
 8. We built module1 module2 and module3a until now  
 module 3a implemented a tool for accesing user claims.
 module 4 we built an implementation of the claim approval process by the agent and implemented guardrails.
